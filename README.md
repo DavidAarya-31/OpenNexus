@@ -1,4 +1,4 @@
-# ?? OpenNexus
+#  OpenNexus
 
 An AI-powered platform that matches developers with open-source projects based on their skills, interests, and GitHub profile analysis. Find your perfect open-source contribution opportunity!
 
@@ -6,29 +6,29 @@ An AI-powered platform that matches developers with open-source projects based o
 ![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)
 ![React](https://img.shields.io/badge/react-18.x-61dafb.svg)
 
-## ? Features
+##  Features
 
-### ?? Smart Matching
+###  Smart Matching
 - **AI-Powered Recommendations**: Get personalized repository suggestions based on your GitHub profile
 - **Skill Analysis**: Automatic detection of your tech stack from repositories and contributions
 - **Match Scoring**: See how well projects align with your expertise
 
-### ?? Comprehensive Analytics
+###  Comprehensive Analytics
 - **Contribution Tracking**: View your GitHub contributions with accurate GraphQL-powered data
 - **Tech Stack Management**: Manage both GitHub-detected and custom technologies
 - **Activity Insights**: Track your open-source journey with detailed statistics
 
-### ?? Advanced Search
+###  Advanced Search
 - **Multi-Filter Search**: Find projects by language, stars, topics, and more
 - **Bookmark Repositories**: Save interesting projects for later
 - **Contribution History**: Visualize your contribution patterns with heatmaps
 
-### ?? Modern UI/UX
+###  Modern UI/UX
 - **Dark/Light Themes**: Beautiful, eye-friendly themes
 - **Responsive Design**: Works seamlessly on desktop and mobile
 - **Professional Interface**: Clean, modern design with smooth animations
 
-## ??? Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **React 18** - Modern UI library
@@ -47,20 +47,20 @@ An AI-powered platform that matches developers with open-source projects based o
 - **Axios** - HTTP client
 - **JWT** - Token-based authentication
 
-## ?? Prerequisites
+##  Prerequisites
 
 - **Node.js** >= 18.0.0
 - **npm** or **yarn**
 - **Supabase** account
 - **GitHub OAuth App** credentials
 
-## ?? Quick Start
+##  Quick Start
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Kedar-1118/openSourceMatchmaker.git
-cd openSourceMatchmaker
+git clone https://github.com/DavidAarya-31/OpenNexus.git
+cd OpenNexus
 ```
 
 ### 2. Backend Setup
@@ -121,81 +121,81 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 ```
 openSourceMatchmaker/
 +-- Backend/                 # Backend server
-¦   +-- src/
-¦   ¦   +-- config/          # Configuration files
-¦   ¦   ¦   +-- database.js  # Supabase client
-¦   ¦   ¦   +-- github.js    # GitHub API config
-¦   ¦   +-- controllers/     # Route controllers
-¦   ¦   ¦   +-- authController.js
-¦   ¦   ¦   +-- profileController.js
-¦   ¦   ¦   +-- recommendationsController.js
-¦   ¦   ¦   +-- savedController.js
-¦   ¦   ¦   +-- searchController.js
-¦   ¦   +-- middleware/      # Express middleware
-¦   ¦   ¦   +-- auth.js      # JWT authentication
-¦   ¦   ¦   +-- errorHandler.js
-¦   ¦   +-- routes/          # API routes
-¦   ¦   ¦   +-- authRoutes.js
-¦   ¦   ¦   +-- profileRoutes.js
-¦   ¦   ¦   +-- recommendationsRoutes.js
-¦   ¦   ¦   +-- savedRoutes.js
-¦   ¦   ¦   +-- searchRoutes.js
-¦   ¦   +-- services/        # Business logic
-¦   ¦   ¦   +-- githubService.js
-¦   ¦   ¦   +-- analysisService.js
-¦   ¦   ¦   +-- matchService.js
-¦   ¦   +-- app.js           # Express app setup
-¦   ¦   +-- server.js        # Server entry point
-¦   +-- supabase/
-¦   ¦   +-- migrations/      # Database migrations
-¦   +-- logs/                # Log files
-¦   +-- .env                 # Backend environment variables
-¦   +-- .env.example         # Backend env template
-¦   +-- package.json         # Backend dependencies
-¦
+Â¦   +-- src/
+Â¦   Â¦   +-- config/          # Configuration files
+Â¦   Â¦   Â¦   +-- database.js  # Supabase client
+Â¦   Â¦   Â¦   +-- github.js    # GitHub API config
+Â¦   Â¦   +-- controllers/     # Route controllers
+Â¦   Â¦   Â¦   +-- authController.js
+Â¦   Â¦   Â¦   +-- profileController.js
+Â¦   Â¦   Â¦   +-- recommendationsController.js
+Â¦   Â¦   Â¦   +-- savedController.js
+Â¦   Â¦   Â¦   +-- searchController.js
+Â¦   Â¦   +-- middleware/      # Express middleware
+Â¦   Â¦   Â¦   +-- auth.js      # JWT authentication
+Â¦   Â¦   Â¦   +-- errorHandler.js
+Â¦   Â¦   +-- routes/          # API routes
+Â¦   Â¦   Â¦   +-- authRoutes.js
+Â¦   Â¦   Â¦   +-- profileRoutes.js
+Â¦   Â¦   Â¦   +-- recommendationsRoutes.js
+Â¦   Â¦   Â¦   +-- savedRoutes.js
+Â¦   Â¦   Â¦   +-- searchRoutes.js
+Â¦   Â¦   +-- services/        # Business logic
+Â¦   Â¦   Â¦   +-- githubService.js
+Â¦   Â¦   Â¦   +-- analysisService.js
+Â¦   Â¦   Â¦   +-- matchService.js
+Â¦   Â¦   +-- app.js           # Express app setup
+Â¦   Â¦   +-- server.js        # Server entry point
+Â¦   +-- supabase/
+Â¦   Â¦   +-- migrations/      # Database migrations
+Â¦   +-- logs/                # Log files
+Â¦   +-- .env                 # Backend environment variables
+Â¦   +-- .env.example         # Backend env template
+Â¦   +-- package.json         # Backend dependencies
+Â¦
 +-- frontend/                # React frontend
-¦   +-- src/
-¦   ¦   +-- components/      # Reusable components
-¦   ¦   ¦   +-- Navbar.jsx
-¦   ¦   ¦   +-- RepoCard.jsx
-¦   ¦   ¦   +-- ThemeToggle.jsx
-¦   ¦   ¦   +-- ProtectedRoute.jsx
-¦   ¦   +-- hooks/           # Custom React hooks
-¦   ¦   ¦   +-- useApi.js
-¦   ¦   +-- pages/           # Page components
-¦   ¦   ¦   +-- Landing.jsx
-¦   ¦   ¦   +-- Login.jsx
-¦   ¦   ¦   +-- Dashboard.jsx
-¦   ¦   ¦   +-- Profile.jsx
-¦   ¦   ¦   +-- Recommendations.jsx
-¦   ¦   ¦   +-- Search.jsx
-¦   ¦   ¦   +-- Saved.jsx
-¦   ¦   ¦   +-- History.jsx
-¦   ¦   +-- services/        # API services
-¦   ¦   ¦   +-- api.js
-¦   ¦   +-- store/           # Zustand stores
-¦   ¦   ¦   +-- authStore.js
-¦   ¦   ¦   +-- themeStore.js
-¦   ¦   +-- utils/           # Utility functions
-¦   ¦   +-- App.jsx          # Main app component
-¦   ¦   +-- main.jsx         # Entry point
-¦   +-- public/              # Static assets
-¦   +-- .env                 # Frontend environment variables
-¦   +-- .env.example         # Frontend env template
-¦   +-- index.html           # HTML template
-¦   +-- vite.config.js       # Vite configuration
-¦   +-- tailwind.config.js   # Tailwind configuration
-¦   +-- package.json         # Frontend dependencies
-¦
+Â¦   +-- src/
+Â¦   Â¦   +-- components/      # Reusable components
+Â¦   Â¦   Â¦   +-- Navbar.jsx
+Â¦   Â¦   Â¦   +-- RepoCard.jsx
+Â¦   Â¦   Â¦   +-- ThemeToggle.jsx
+Â¦   Â¦   Â¦   +-- ProtectedRoute.jsx
+Â¦   Â¦   +-- hooks/           # Custom React hooks
+Â¦   Â¦   Â¦   +-- useApi.js
+Â¦   Â¦   +-- pages/           # Page components
+Â¦   Â¦   Â¦   +-- Landing.jsx
+Â¦   Â¦   Â¦   +-- Login.jsx
+Â¦   Â¦   Â¦   +-- Dashboard.jsx
+Â¦   Â¦   Â¦   +-- Profile.jsx
+Â¦   Â¦   Â¦   +-- Recommendations.jsx
+Â¦   Â¦   Â¦   +-- Search.jsx
+Â¦   Â¦   Â¦   +-- Saved.jsx
+Â¦   Â¦   Â¦   +-- History.jsx
+Â¦   Â¦   +-- services/        # API services
+Â¦   Â¦   Â¦   +-- api.js
+Â¦   Â¦   +-- store/           # Zustand stores
+Â¦   Â¦   Â¦   +-- authStore.js
+Â¦   Â¦   Â¦   +-- themeStore.js
+Â¦   Â¦   +-- utils/           # Utility functions
+Â¦   Â¦   +-- App.jsx          # Main app component
+Â¦   Â¦   +-- main.jsx         # Entry point
+Â¦   +-- public/              # Static assets
+Â¦   +-- .env                 # Frontend environment variables
+Â¦   +-- .env.example         # Frontend env template
+Â¦   +-- index.html           # HTML template
+Â¦   +-- vite.config.js       # Vite configuration
+Â¦   +-- tailwind.config.js   # Tailwind configuration
+Â¦   +-- package.json         # Frontend dependencies
+Â¦
 +-- DEPLOYMENT.md            # Deployment instructions
 +-- README.md                # This file
 ```
 
-> **?? Detailed Documentation**
+> ** Detailed Documentation**
 > - [Backend Documentation](./Backend/README.md) - API, database, and server details
 > - [Frontend Documentation](./frontend/README.md) - Components, hooks, and styling
 
-## ?? GitHub OAuth Setup
+##  GitHub OAuth Setup
 
 1. Go to [GitHub Settings ? Developer Settings ? OAuth Apps](https://github.com/settings/developers)
 2. Click \"New OAuth App\"
@@ -205,14 +205,14 @@ openSourceMatchmaker/
    - **Authorization callback URL**: `http://localhost:5000/auth/github/callback`
 4. Copy Client ID and Client Secret to your `.env` files in both `Backend` and `frontend` directories
 
-## ??? Database Setup
+##  Database Setup
 
 The application uses Supabase (PostgreSQL). Run these migrations in order in your Supabase SQL editor:
 
 1. `Backend/supabase/migrations/20251202173826_create_users_and_repos_tables.sql` - Base tables
 2. `Backend/supabase/migrations/20251205_add_user_techstack.sql` - Tech stack column
 
-## ?? API Endpoints
+##  API Endpoints
 
 ### Authentication
 - `POST /auth/github` - Initiate GitHub OAuth
@@ -238,7 +238,7 @@ The application uses Supabase (PostgreSQL). Run these migrations in order in you
 - `POST /saved/add` - Save a repository
 - `POST /saved/remove` - Remove saved repository
 
-## ?? Features Overview
+##  Features Overview
 
 ### Landing Page
 - Attractive hero section with platform overview
@@ -278,7 +278,7 @@ The application uses Supabase (PostgreSQL). Run these migrations in order in you
 - Activity statistics
 - Streak tracking
 
-## ?? Environment Variables
+##  Environment Variables
 
 ### Backend (`Backend/.env`)
 ```env
@@ -298,7 +298,7 @@ VITE_API_URL=
 VITE_GITHUB_CLIENT_ID=
 ```
 
-## ?? Deployment
+##  Deployment
 
 See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions.
 
@@ -306,7 +306,7 @@ See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions.
 - **Frontend**: Vercel, Netlify, Cloudflare Pages
 - **Backend**: Render, Railway, Heroku
 
-## ?? Contributing
+##  Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -316,22 +316,22 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## ?? License
+##  License
 
 This project is licensed under the MIT License.
 
-## ????? Author
+##  Author
 
-**Kedar**
-- GitHub: [@Kedar-1118](https://github.com/Kedar-1118)
+**Alok Kulkarni**
+- GitHub: [@AlokKulkarni-11](https://github.com/AlokKulkarni-11)
 
-## ?? Acknowledgments
+##  Acknowledgments
 
 - GitHub API for providing comprehensive developer data
 - Supabase for the excellent backend infrastructure
 - The open-source community for inspiration
 
-## ?? Support
+##  Support
 
 For support, email or open an issue on GitHub.
 
